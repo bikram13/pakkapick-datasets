@@ -1,6 +1,6 @@
 # RO water wastage in India (2026) — PakkaPick, CC BY 4.0
 # reject_per_litre=(1/recovery)-1; household waste=reject x daily purified L
-# 25% = many older/installed units; 60% = new BIS-compliant target (IS 16240:2023)
+# 25% = many older/installed units; 60% = efficient/new-generation unit. 2023 Rules cover reject-water; NGT 60%/TDS-500 mandate stayed by Supreme Court 2022.
 # Source: pakkapick.in/ro-water-wastage-india-2026
 recovery_pct,reject_L_per_L,waste_L_day_10Lday,waste_L_month_10Lday,waste_L_year_10Lday
 25,3.00,30.0,900,10950

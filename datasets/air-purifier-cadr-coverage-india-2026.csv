@@ -1,0 +1,13 @@
+# Air purifier CADR to honest room coverage in India (2026) — PakkaPick, CC BY 4.0
+# honest_area_sqft = CADR(m3/h) / (ceiling_m x ACH) x 10.7639; ACH=5; ceiling=10ft=3.048m; CFM=m3h/1.699
+# No product specs — pure unit math. Sources: AHAM (4.8 ACH certified basis + 2/3 rule), US EPA, US CDC (5 ACH), WHO 2021, CPCB.
+CADR (m3/h),CADR (CFM),Honest coverage (sq ft) at 5 ACH and 10ft ceiling
+100,59,71
+150,88,106
+200,118,141
+250,147,177
+300,177,212
+350,206,247
+400,235,283
+500,294,353
+600,353,424

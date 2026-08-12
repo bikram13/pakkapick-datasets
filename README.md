@@ -10,6 +10,7 @@ These are the same datasets that power the interactive tables on pakkapick.in. T
 
 | Dataset | Rows | Live source (canonical) |
 |---|---|---|
+| [Air purifier CADR → honest room coverage (India 2026)](datasets/air-purifier-cadr-coverage-india-2026.csv) | 9 | [pakkapick.in/air-purifier-cadr-for-room-size-india-2026](https://pakkapick.in/air-purifier-cadr-for-room-size-india-2026) |
 | [Appliance running cost by Indian state (2026)](datasets/appliance-running-cost-by-state-india-2026.csv) | 16 | [pakkapick.in/appliance-running-cost-by-state-india-2026](https://pakkapick.in/appliance-running-cost-by-state-india-2026) |
 | [Ceiling fan running cost & BLDC savings (2026)](datasets/ceiling-fan-running-cost-india-2026.csv) | 3 | [pakkapick.in/ceiling-fan-running-cost-india-2026](https://pakkapick.in/ceiling-fan-running-cost-india-2026) |
 | [Dehumidifier running cost in India (2026)](datasets/dehumidifier-running-cost-india-2026.csv) | 5 | [pakkapick.in/dehumidifier-running-cost-india-2026](https://pakkapick.in/dehumidifier-running-cost-india-2026) |
@@ -38,6 +39,14 @@ Running costs use a transparent, reproducible model:
 These are **estimates for comparison**, not billed amounts — your actual cost depends on your tariff slab, usage hours, and local duties.
 
 ## Dataset details
+
+### Air purifier CADR → honest room coverage (India 2026)
+
+- **File:** [`datasets/air-purifier-cadr-coverage-india-2026.csv`](datasets/air-purifier-cadr-coverage-india-2026.csv) — 9 data rows
+- **Columns:** `CADR (m3/h)`, `CADR (CFM)`, `Honest coverage (sq ft) at 5 ACH and 10ft ceiling`
+- **Source page:** https://pakkapick.in/air-purifier-cadr-for-room-size-india-2026
+
+**Method (verbatim from the file):** honest_area_sqft = CADR(m3/h) / (ceiling_m x ACH) x 10.7639; ACH=5; ceiling=10ft=3.048m; CFM=m3h/1.699  ·  No product specs — pure unit math. Sources: AHAM (4.8 ACH certified basis + 2/3 rule), US EPA, US CDC (5 ACH), WHO 2021, CPCB.
 
 ### Appliance running cost by Indian state (2026)
 
@@ -101,7 +110,7 @@ These are **estimates for comparison**, not billed amounts — your actual cost 
 - **Columns:** `recovery_pct`, `reject_L_per_L`, `waste_L_day_10Lday`, `waste_L_month_10Lday`, `waste_L_year_10Lday`
 - **Source page:** https://pakkapick.in/ro-water-wastage-india-2026
 
-**Method (verbatim from the file):** reject_per_litre=(1/recovery)-1; household waste=reject x daily purified L  ·  25% = many older/installed units; 60% = new BIS-compliant target (IS 16240:2023)  ·  Source: pakkapick.in/ro-water-wastage-india-2026  ·  by usage at 25% recovery
+**Method (verbatim from the file):** reject_per_litre=(1/recovery)-1; household waste=reject x daily purified L  ·  25% = many older/installed units; 60% = efficient/new-generation unit. 2023 Rules cover reject-water; NGT 60%/TDS-500 mandate stayed by Supreme Court 2022.  ·  Source: pakkapick.in/ro-water-wastage-india-2026  ·  by usage at 25% recovery
 
 ---
 
