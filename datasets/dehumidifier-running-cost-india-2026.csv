@@ -1,0 +1,8 @@
+Size,Representative rated power (W),Capacity,INR/hour,INR/month (8h/day),INR/season (4 months at 8h/day),Notes
+Mini (Peltier),25,~0.3 L/day,0.2,48,192,wardrobe/bathroom only — removes very little water
+Small compressor,215,12 L/day,1.7,413,1651,"small bedroom, 1 room"
+Mid compressor,350,20 L/day,2.8,672,2688,most common home size
+Large compressor,400,30 L/day,3.2,768,3072,large room / hall
+Basement / high-capacity,720,50 L/day,5.8,1382,5530,"basement, whole floor, damp storage"
+
+# Running cost = rated power (kW) x hours/day x days x tariff. Basis: INR 8/unit (kWh) higher-slab domestic tariff, 8 hours/day, season = 120 days (~4-month monsoon). Representative wattage per size; real units draw within the ranges shown on the page. Power ratings are from real dehumidifiers sold in India (Novita/Origin, Power Pye, White Westinghouse, Sharp) and manufacturer spec sheets. Costs scale linearly with your state tariff (INR 5.20 Gujarat to INR 17.68 Maharashtra). Source: PakkaPick, https://pakkapick.in/dehumidifier-running-cost-india-2026 . License: CC-BY-4.0.

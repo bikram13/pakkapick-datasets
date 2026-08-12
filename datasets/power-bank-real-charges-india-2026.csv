@@ -1,0 +1,8 @@
+# Power bank real usable charges in India (2026) — PakkaPick, CC BY 4.0
+# usable = rated x 0.65 (3.7V cell -> 5V USB + conversion loss); charges = usable / phone battery mAh; Wh = rated x 3.7V
+# Source: pakkapick.in/power-bank-real-charges-india-2026
+rated_mAh,usable_mAh_at_5V,energy_Wh,charges_iPhone_15,charges_Galaxy_S24,charges_OnePlus_12,charges_Typical_5000mAh_Android
+5000,3250,18.5,0.97,0.81,0.60,0.65
+10000,6500,37.0,1.94,1.63,1.20,1.30
+20000,13000,74.0,3.88,3.25,2.41,2.60
+27000,17550,99.9,5.24,4.39,3.25,3.51

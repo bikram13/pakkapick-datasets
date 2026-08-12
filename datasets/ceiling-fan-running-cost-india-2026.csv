@@ -1,0 +1,7 @@
+# Ceiling fan running cost & BLDC savings in India (2026) — PakkaPick, CC BY 4.0
+# kWh/yr=W/1000 x 10h/day x 240 days; cost=kWh x Rs8/unit; BLDC saving vs 75W
+# Source: pakkapick.in/ceiling-fan-running-cost-india-2026
+fan_type,watts,kWh_per_year,Rs_per_year,saving_vs_75W_Rs_year
+regular_induction,75,180,1440,0
+5star_induction,50,120,960,480
+bldc,30,72,576,864

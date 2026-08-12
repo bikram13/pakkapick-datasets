@@ -1,0 +1,19 @@
+State,Regulator,Top slab domestic energy charge (INR per kWh),Slab threshold,Slab structure,AC annual cost INR (1.5T 5-star 730 kWh/yr),Fridge annual cost INR (461 kWh/yr),Verification
+Gujarat,GERC,5.20,"above 250 units/month (urban RGP, post-paid)",telescopic,3800,2400,primary-verified
+Karnataka,KERC,5.80,"flat — all units (no slabs)",flat,4230,2670,primary-verified
+Odisha,OERC,6.10,"above 400 units/month",telescopic,4450,2810,primary-verified
+Uttar Pradesh,UPERC,6.50,"above 300 units/month (urban LMV-1)",telescopic,4750,3000,primary-verified
+Madhya Pradesh,MPERC,6.98,"above 300 units/month (LV-1.2)",telescopic,5100,3220,primary-verified
+Punjab,PSERC,7.05,"above 300 units/month",telescopic (2-slab),5150,3250,corroborated
+Bihar,BERC,7.42,"flat — DS-II urban demand-based, all units (FY2026-27)",flat (FY26-27) / prior top ₹8.95,5420,3420,primary-verified
+Haryana,HERC,7.50,"above 1000 units/month (Category III, load >5kW)",telescopic,5480,3460,primary-verified
+Rajasthan,RERC,7.50,"above 500 units/month",telescopic,5480,3460,primary-verified
+Delhi,DERC,8.00,"above 1200 units/month",telescopic,5840,3690,corroborated
+Kerala,KSERC,9.20,"above 500 units/month — NON-telescopic (whole bill at flat rate)",non-telescopic cliff,6720,4240,primary-verified
+West Bengal,WBERC,9.22,"above 900 units/month",telescopic,6730,4250,primary-verified
+Andhra Pradesh,APERC,9.75,"above 400 units/month",telescopic,7120,4490,primary-verified
+Telangana,TSERC,10.00,"above 800 units/month",telescopic,7300,4610,primary-verified
+Tamil Nadu,TNERC,11.55,"above 1000 units/bi-month (≈ >500/month)",telescopic (bi-monthly),8430,5320,corroborated
+Maharashtra,MERC,17.68,"above 500 units/month",telescopic,12910,8150,primary-verified
+
+# Energy charge only (excludes fixed/demand charges, FAC/FPPCA/PPAC, electricity duty, and subsidies). Rates are the highest domestic slab from each state FY2025-26 (or in-force FY2026-27) tariff order. Appliance kWh from BEE labels (AC) and Prayas Energy Group field data (fridge). Source: PakkaPick, https://pakkapick.in/appliance-running-cost-by-state-india-2026 . License: CC-BY-4.0.

@@ -1,0 +1,7 @@
+Type,Representative rated power (W),Typical use,INR/hour,INR/month (8h/night),INR/season (4 months at 8h/night),Notes
+Ultrasonic cool-mist,25,Small bedroom / nursery,0.2,48,192,near-free to run
+Evaporative (wick + fan),50,Bedroom / study,0.4,96,384,no white dust
+Warm-mist / steam,250,Small–medium room,2.0,480,1920,germ-free steam; ~10× the ultrasonic cost
+Large warm-mist,350,Large room / hall,2.8,672,2688,runs like a small heater
+
+# Running cost = rated power (kW) x hours/night x nights x tariff. Basis: INR 8/unit (kWh) higher-slab domestic tariff, 8 hours/night, season = 120 nights (~4-month dry winter, Nov–Feb interior India). Representative wattage per type; real units draw within the ranges shown on the page. Costs scale linearly with your state tariff (INR 5.20 Gujarat to INR 17.68 Maharashtra). Source: PakkaPick, https://pakkapick.in/humidifier-running-cost-india-2026 . License: CC-BY-4.0.

@@ -1,0 +1,13 @@
+# RO water wastage in India (2026) — PakkaPick, CC BY 4.0
+# reject_per_litre=(1/recovery)-1; household waste=reject x daily purified L
+# 25% = many older/installed units; 60% = new BIS-compliant target (IS 16240:2023)
+# Source: pakkapick.in/ro-water-wastage-india-2026
+recovery_pct,reject_L_per_L,waste_L_day_10Lday,waste_L_month_10Lday,waste_L_year_10Lday
+25,3.00,30.0,900,10950
+33,2.03,20.3,609,7411
+50,1.00,10.0,300,3650
+60,0.67,6.7,200,2433
+# by usage at 25% recovery
+25pct_use7Lday,3.00,21,630,7665
+25pct_use10Lday,3.00,30,900,10950
+25pct_use15Lday,3.00,45,1350,16425

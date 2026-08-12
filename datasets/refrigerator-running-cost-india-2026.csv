@@ -1,0 +1,9 @@
+# Refrigerator running cost by BEE star in India (2026) — PakkaPick, CC BY 4.0
+# representative kWh/year for a ~250L frost-free double-door (current BEE labels); cost=kWh x Rs8/unit; check your model BEE label
+# Source: pakkapick.in/refrigerator-running-cost-india-2026
+bee_star,kWh_per_year_label,Rs_per_year,saving_vs_3star_Rs_year
+1star,290,2320,-640
+2star,250,2000,-320
+3star,210,1680,0
+4star,180,1440,240
+5star,155,1240,440
