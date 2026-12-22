@@ -1,0 +1,13 @@
+# RO water purifier maintenance cost in India (2026) — PakkaPick, CC BY 4.0
+# annual = typical_price x replacements/yr; membrane spread over ~2.5 yrs; electricity = pump 40-60W x ~1hr/day x Rs8
+# prices are indicative Indian market ranges (brand/seller vary); UV lamp only on RO+UV models
+# Source: pakkapick.in/ro-water-purifier-maintenance-cost-india-2026
+part,price_low_Rs,price_high_Rs,replace,annual_low_Rs,annual_high_Rs
+sediment_precarbon_prefilters,400,650,every_6_months,800,1300
+ro_membrane,1000,2500,every_2-3_years,400,1000
+postcarbon_mineral_cartridge,250,450,yearly,250,450
+uv_lamp_if_UV,400,800,yearly,400,800
+electricity_pump,,,40-60W_~1hr/day,150,300
+TOTAL_DIY,,,per_year,2000,3850
+TOTAL_AMC_brand,,,per_year,2500,4000
+# electricity is only ~8% of the running cost — the rest is consumables

@@ -1,0 +1,27 @@
+# Induction vs LPG gas cooking cost in India (2026) — PakkaPick, CC BY 4.0
+# gas Rs/useful-kWh=(cyl/(14.2*12.8))/burner_eff; induction=tariff/0.85
+# cylinder Rs900/14.2kg (~182 kWh); burner BIS-lab ~68%, field ~50-65% (base 62%); induction hob 85%
+# Source: pakkapick.in/induction-vs-gas-cooking-cost-india-2026
+
+# gas cost per useful kWh by burner efficiency (vs induction Rs9.41 at Rs8/unit)
+burner_efficiency_pct,gas_Rs_per_useful_kWh,vs_induction
+50,9.90,induction 5% cheaper
+55,9.00,gas 4% cheaper
+62,7.99,gas 15% cheaper
+68,7.28,gas 23% cheaper
+70,7.07,gas 25% cheaper
+
+# induction vs gas per useful kWh by electricity tariff (gas at 62% burner = Rs7.99)
+electricity_tariff_Rs_per_unit,induction_Rs_per_useful_kWh,gas_Rs_per_useful_kWh,cheaper
+5,5.88,7.99,induction
+6,7.06,7.99,induction
+7,8.24,7.99,gas
+8,9.41,7.99,gas
+10,11.76,7.99,gas
+
+# task costs at Rs8/unit + Rs900 cylinder + 62% burner
+task,useful_kWh,gas_Rs,induction_Rs
+boil_1L,0.087,0.70,0.82
+boil_3L,0.262,2.09,2.46
+month_family_cooking,112.691,900.00,1060.62
+# crossover: induction wins below Rs6.8/unit, or above Rs1061/cylinder, or below ~55% burner

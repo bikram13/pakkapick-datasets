@@ -1,0 +1,16 @@
+# TV running cost in India (2026) — PakkaPick, CC BY 4.0
+# on-mode watts x 5 h/day x 365 days x Rs8/unit; standby = 0.5W x 24 x 365
+# Source: pakkapick.in/tv-running-cost-india-2026
+size_inch,on_mode_watts,kwh_year,inr_month,inr_year
+32,40,73,49,584
+43,75,137,91,1095
+50,90,164,109,1314
+55,110,201,134,1606
+65,150,274,183,2190
+standby,0.5,4.4,,35
+# 55-inch (110W, 201 kWh/yr) by state tariff (Rs/unit)
+55_Gujarat,110,201,,1044 @Rs5.2
+55_Delhi,110,201,,1606 @Rs8
+55_West_Bengal,110,201,,1851 @Rs9.22
+55_Tamil_Nadu,110,201,,2319 @Rs11.55
+55_Maharashtra,110,201,,3549 @Rs17.68

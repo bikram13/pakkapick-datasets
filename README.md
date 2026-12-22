@@ -19,6 +19,11 @@ These are the same datasets that power the interactive tables on pakkapick.in. T
 | [Power bank real usable charges (2026)](datasets/power-bank-real-charges-india-2026.csv) | 4 | [pakkapick.in/power-bank-real-charges-india-2026](https://pakkapick.in/power-bank-real-charges-india-2026) |
 | [Refrigerator running cost by BEE star (2026)](datasets/refrigerator-running-cost-india-2026.csv) | 5 | [pakkapick.in/refrigerator-running-cost-india-2026](https://pakkapick.in/refrigerator-running-cost-india-2026) |
 | [RO water-purifier wastage in India (2026)](datasets/ro-water-wastage-india-2026.csv) | 7 | [pakkapick.in/ro-water-wastage-india-2026](https://pakkapick.in/ro-water-wastage-india-2026) |
+| [Induction vs LPG gas cooking cost in India (2026)](datasets/induction-vs-gas-cooking-cost-india-2026.csv) | 18 | [pakkapick.in/induction-vs-gas-cooking-cost-india-2026](https://pakkapick.in/induction-vs-gas-cooking-cost-india-2026) |
+| [Inverter battery backup time in India (2026)](datasets/inverter-battery-backup-time-india-2026.csv) | 7 | [pakkapick.in/inverter-battery-backup-time-india-2026](https://pakkapick.in/inverter-battery-backup-time-india-2026) |
+| [RO water-purifier maintenance cost in India (2026)](datasets/ro-water-purifier-maintenance-cost-india-2026.csv) | 7 | [pakkapick.in/ro-water-purifier-maintenance-cost-india-2026](https://pakkapick.in/ro-water-purifier-maintenance-cost-india-2026) |
+| [TV running cost in India (2026)](datasets/tv-running-cost-india-2026.csv) | 11 | [pakkapick.in/tv-running-cost-india-2026](https://pakkapick.in/tv-running-cost-india-2026) |
+| [Washing machine running cost in India (2026)](datasets/washing-machine-running-cost-india-2026.csv) | 10 | [pakkapick.in/washing-machine-running-cost-india-2026](https://pakkapick.in/washing-machine-running-cost-india-2026) |
 
 ## License
 
@@ -115,3 +120,43 @@ These are **estimates for comparison**, not billed amounts — your actual cost 
 ---
 
 *Maintained by [Bikram Nath](https://pakkapick.in/author/bikram-nath) · corrections & data questions: 31nathbikram@gmail.com · [pakkapick.in](https://pakkapick.in/)*
+
+### Induction vs LPG gas cooking cost in India (2026)
+
+- **File:** [`datasets/induction-vs-gas-cooking-cost-india-2026.csv`](datasets/induction-vs-gas-cooking-cost-india-2026.csv) — 18 data rows
+- **Columns:** ``
+- **Source page:** https://pakkapick.in/induction-vs-gas-cooking-cost-india-2026
+
+**Method (verbatim from the file):** gas Rs/useful-kWh=(cyl/(14.2*12.8))/burner_eff; induction=tariff/0.85  ·  cylinder Rs900/14.2kg (~182 kWh); burner BIS-lab ~68%, field ~50-65% (base 62%); induction hob 85%  ·  Source: pakkapick.in/induction-vs-gas-cooking-cost-india-2026  ·  gas cost per useful kWh by burner efficiency (vs induction Rs9.41 at Rs8/unit)  ·  induction vs gas per useful kWh by electricity tariff (gas at 62% burner = Rs7.99)  ·  task costs at Rs8/unit + Rs900 cylinder + 62% burner  ·  crossover: induction wins below Rs6.8/unit, or above Rs1061/cylinder, or below ~55% burner
+
+### Inverter battery backup time in India (2026)
+
+- **File:** [`datasets/inverter-battery-backup-time-india-2026.csv`](datasets/inverter-battery-backup-time-india-2026.csv) — 7 data rows
+- **Columns:** `battery_Ah`, `chemistry`, `nameplate_Wh`, `usable_Wh`, `hrs_120W`, `hrs_300W`, `hrs_500W`
+- **Source page:** https://pakkapick.in/inverter-battery-backup-time-india-2026
+
+**Method (verbatim from the file):** backup_hours = Ah x 12V x DoD x 0.85 inverter-eff / load_W; DoD 0.5 lead-acid, 0.9 lithium  ·  Source: pakkapick.in/inverter-battery-backup-time-india-2026
+
+### RO water-purifier maintenance cost in India (2026)
+
+- **File:** [`datasets/ro-water-purifier-maintenance-cost-india-2026.csv`](datasets/ro-water-purifier-maintenance-cost-india-2026.csv) — 7 data rows
+- **Columns:** `part`, `price_low_Rs`, `price_high_Rs`, `replace`, `annual_low_Rs`, `annual_high_Rs`
+- **Source page:** https://pakkapick.in/ro-water-purifier-maintenance-cost-india-2026
+
+**Method (verbatim from the file):** annual = typical_price x replacements/yr; membrane spread over ~2.5 yrs; electricity = pump 40-60W x ~1hr/day x Rs8  ·  prices are indicative Indian market ranges (brand/seller vary); UV lamp only on RO+UV models  ·  Source: pakkapick.in/ro-water-purifier-maintenance-cost-india-2026  ·  electricity is only ~8% of the running cost — the rest is consumables
+
+### TV running cost in India (2026)
+
+- **File:** [`datasets/tv-running-cost-india-2026.csv`](datasets/tv-running-cost-india-2026.csv) — 11 data rows
+- **Columns:** `size_inch`, `on_mode_watts`, `kwh_year`, `inr_month`, `inr_year`
+- **Source page:** https://pakkapick.in/tv-running-cost-india-2026
+
+**Method (verbatim from the file):** on-mode watts x 5 h/day x 365 days x Rs8/unit; standby = 0.5W x 24 x 365  ·  Source: pakkapick.in/tv-running-cost-india-2026  ·  55-inch (110W, 201 kWh/yr) by state tariff (Rs/unit)
+
+### Washing machine running cost in India (2026)
+
+- **File:** [`datasets/washing-machine-running-cost-india-2026.csv`](datasets/washing-machine-running-cost-india-2026.csv) — 10 data rows
+- **Columns:** `wash_temperature`, `kwh_per_wash`, `inr_per_wash`, `inr_per_year`
+- **Source page:** https://pakkapick.in/washing-machine-running-cost-india-2026
+
+**Method (verbatim from the file):** per-cycle kWh x Rs8/unit; annual = per-cycle kWh x ~260 washes/yr (~5/week)  ·  heating water dominates: 1.163 Wh per litre per degC  ·  Source: pakkapick.in/washing-machine-running-cost-india-2026  ·  40C warm washes/year (234 kWh) by state tariff (Rs/unit)
